@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>factorial of n number using alert</title>
+    <script>
+        
+        function displayDate() {
+            const today = new Date();
+            document.getElementById("dateBox").value = today.toLocaleDateString();
+        }
+
+        
+        function calculateFactorial() {
+           
+            let num = prompt("Enter a number to calculate its factorial:");
+        
+            num = parseInt(num);
+            let factorial = 1;
+            if (isNaN(num) || num < 0) {
+                alert("Please enter a valid non-negative number.");
+                return;
+            }
+            for (let i = 1; i <= num; i++) {
+                factorial *= i;
+            }
+            alert("The factorial of " + num + " is " + factorial + ".");
+        }
+    </script>
+</head>
+<body>
+    <h2>factorial of n number using alert</h2>
+
+    <button onclick="displayDate()">Display Date</button>
+    <input type="text" id="dateBox" placeholder="Date will appear here">
+    <button onclick="calculateFactorial()">Calculate Factorial</button>
+
+</body>
+</html>
